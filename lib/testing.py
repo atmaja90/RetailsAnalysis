@@ -8,4 +8,4 @@ def detect_encoding(file_path):
 
 file_path = "E:\\Filestomove\\shared07\\movies.dat"
 encoding = detect_encoding(file_path)
-print(f"Detected encoding: {encoding}")
+print(f"Detected new encoding: {encoding}")
